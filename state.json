@@ -1,0 +1,65 @@
+[
+  {
+    "secteur": "restaurant",
+    "niche": "restaurant",
+    "zone": "Dakar",
+    "score": 78,
+    "tier": "CHAUD (75-100)",
+    "link": "https://kolonell.com/r/KOL-BOUBACAR-D44?niche=restaurant",
+    "at": "2026-11-28T20:32:58.554Z"
+  },
+  {
+    "secteur": "clinique",
+    "niche": "clinique",
+    "zone": "Dakar",
+    "score": 78,
+    "tier": "CHAUD (75-100)",
+    "link": "https://kolonell.com/r/KOL-BOUBACAR-D44?niche=clinique",
+    "at": "2026-11-28T20:32:58.566Z"
+  },
+  {
+    "secteur": "pharmacie",
+    "niche": "pharmacie",
+    "zone": "Yoff",
+    "score": 65,
+    "tier": "TIEDE (50-74)",
+    "link": "https://kolonell.com/r/KOL-BOUBACAR-D44?niche=pharmacie",
+    "at": "2026-11-28T20:37:32.403Z"
+  },
+  {
+    "secteur": "pharmacie",
+    "niche": "pharmacie",
+    "zone": "Yoff",
+    "score": 65,
+    "tier": "TIEDE (50-74)",
+    "link": "https://kolonell.com/r/KOL-BOUBACAR-D44?niche=pharmacie",
+    "at": "2026-11-28T20:38:23.000Z"
+  },
+  {
+    "secteur": "restaurant",
+    "niche": "restaurant",
+    "zone": "Dakar",
+    "score": 78,
+    "tier": "CHAUD (75-100)",
+    "link": "https://kolonell.com/r/KOL-BOUBACAR-D44?niche=restaurant",
+    "at": "2026-11-28T20:43:38.636Z"
+  },
+  {
+    "secteur": "clinique",
+    "niche": "clinique",
+    "zone": "Dakar",
+    "score": 78,
+    "tier": "CHAUD (75-100)",
+    "link": "https://kolonell.com/r/KOL-BOUBACAR-D44?niche=clinique",
+    "at": "2026-11-28T20:43:38.649Z"
+  },
+  {
+    "secteur": "pharmacie",
+    "niche": "pharmacie",
+    "zone": "Yoff",
+    "score": 65,
+    "tier": "TIEDE (50-74)",
+    "link": "https://kolonell.com/r/KOL-BOUBACAR-D44?niche=pharmacie",
+    "at": "2026-11-28T20:43:43.819Z"
+  }
+]
